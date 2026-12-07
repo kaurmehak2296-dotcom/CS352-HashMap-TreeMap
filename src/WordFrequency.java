@@ -1,4 +1,7 @@
 import java.io.File;
+import java.util.TreeMap;
+import java.util.Map;
+
 import java.io.FileNotFoundException;
 import java.util.ArrayList;
 import java.util.List;
@@ -24,6 +27,16 @@ public class WordFrequency {
 
         input.close();
 
-        System.out.println("Total words: " + words.size());
+        Map<String, Integer> treeMap = new TreeMap<>();
+
+        for (String word : words) {
+            if (treeMap.containsKey(word)) {
+                treeMap.put(word, treeMap.get(word) + 1);
+            } else {
+                treeMap.put(word, 1);
+            }
+        }
+
+        System.out.println(treeMap);
     }
 }
