@@ -15,7 +15,7 @@ public class WordFrequency {
 
         List<String> words = new ArrayList<>();
 
-        Scanner input = new Scanner(new File("sample.txt"), "UTF-8");
+        Scanner input = new Scanner(new File("book.txt"), "UTF-8");
 
         // Read and clean the words
         while (input.hasNext()) {
